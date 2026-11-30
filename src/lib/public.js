@@ -21,7 +21,7 @@ export function classify(m) {
   return { explorable, servable };
 }
 
-const GEOCONTEXT_FRONT = "https://www.openhistorymap.org/geocontext-front";
+const GEOCONTEXT_FRONT = "https://geocontext.info/geocontext-front";
 
 /** A dataset repo can also be a GeoContext map (https://www.openhistorymap.org/geocontext-front/).
  *  The manifest says so with a `geocontext` block: `{ descriptor, story?, map? }`.

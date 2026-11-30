@@ -12,7 +12,7 @@ suite("geocontextMap", () => {
   });
   it("derives the geocontext-front URL from the repo when only a descriptor is given", () => {
     expect(geocontextMap("openhistorymap/valle_trebba", { geocontext: { descriptor: "gcx.json" } }))
-      .toBe("https://www.openhistorymap.org/geocontext-front/openhistorymap/valle_trebba/map");
+      .toBe("https://geocontext.info/geocontext-front/openhistorymap/valle_trebba/map");
   });
   it("ignores non-https map URLs", () => {
     expect(geocontextMap("o/r", { geocontext: { map: "javascript:alert(1)" } })).toBeNull();
