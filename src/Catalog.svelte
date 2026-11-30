@@ -61,6 +61,11 @@
           <a class="repo" href={it.url} target="_blank" rel="noopener">
             {it.repo}<Icon name="external" size={12} />
           </a>
+          {#if it.geocontext}
+            <a class="repo" href={it.geocontext} target="_blank" rel="noopener"
+               title="This repository is also a GeoContext map">
+              Open the map (GeoContext)<Icon name="external" size={12} /></a>
+          {/if}
           {#if it.description}<p class="desc">{it.description}</p>{/if}
 
           <div class="foot">

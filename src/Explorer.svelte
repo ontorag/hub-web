@@ -86,6 +86,11 @@
         <h1>{meta.title}</h1>
         <a class="repo" href={meta.url} target="_blank" rel="noopener">
           {meta.repo}<Icon name="external" size={12} /></a>
+        {#if meta.geocontext}
+          <a class="repo" href={meta.geocontext} target="_blank" rel="noopener"
+             title="This repository is also a GeoContext map">
+            Open the map (GeoContext)<Icon name="external" size={12} /></a>
+        {/if}
       </div>
       <div class="badges">
         <span class="chip ro"><Icon name="globe" size={11} /> read-only</span>

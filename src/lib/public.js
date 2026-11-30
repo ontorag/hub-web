@@ -21,6 +21,18 @@ export function classify(m) {
   return { explorable, servable };
 }
 
+const GEOCONTEXT_FRONT = "https://www.openhistorymap.org/geocontext-front";
+
+/** A dataset repo can also be a GeoContext map (https://www.openhistorymap.org/geocontext-front/).
+ *  The manifest says so with a `geocontext` block: `{ descriptor, story?, map? }`.
+ *  Returns the map URL, or null when the repo declares no map. */
+export function geocontextMap(repo, m) {
+  const g = m?.geocontext;
+  if (!g || typeof g !== "object") return null;
+  if (typeof g.map === "string" && /^https:\/\//.test(g.map)) return g.map;
+  return g.descriptor ? `${GEOCONTEXT_FRONT}/${repo}/map` : null;
+}
+
 export function describe(item, m) {
   const ds = m?.dataset || {};
   const counts = m?.content?.counts || {};
@@ -31,6 +43,7 @@ export function describe(item, m) {
   return { repo: item.repo, title: ds.name || item.title || item.repo.split("/").pop(),
            description: item.description || "", license: ds.license || "",
            version: ds.version || "", stats, url: `https://github.com/${item.repo}`,
+           geocontext: geocontextMap(item.repo, m),
            ...classify(m) };
 }
 
