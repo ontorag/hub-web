@@ -8,5 +8,10 @@
     "repo": "openhistorymap/valle_trebba",
     "title": "Valle Trebba excavation journals",
     "description": "Excavation journals (1922–1936) of the Valle Trebba necropolis at Spina, aligned to the Open History Map ontology. The same repository is a GeoContext map."
+  },
+  {
+    "repo": "openhistorymap/domaslaw",
+    "title": "Domasław and Chrzanów Bronze Age cemetery",
+    "description": "The 2022 source catalogue (IAE PAN, CC BY-SA 3.0 PL) of a Lusatian Urnfield cemetery near Wrocław: 1,548 features, aligned to the Open History Map ontology. The same repository is a GeoContext map with a Storybook narration."
   }
 ]
