@@ -33,5 +33,10 @@
     "repo": "openfantasymap/fate-srd-ontorag",
     "title": "Fate SRD",
     "description": "A knowledge graph over Evil Hat's CC BY Fate SRDs (Core, Accelerated, Condensed, the toolkits and open worlds): aspects, the four actions and outcomes, skills and approaches, stunts, stress and consequences, the ladder. Fate is a trademark of Evil Hat Productions, LLC."
+  },
+  {
+    "repo": "openfantasymap/brp-orc-ontorag",
+    "title": "Basic Roleplaying (ORC)",
+    "description": "A knowledge graph over Chaosium's Basic Roleplaying ORC Content Document (Basic Roleplaying: Universal Game Engine, © 2023 Chaosium Inc., by Jason Durall and Steve Perrin, under the ORC License): characteristics and derived values, skills and professions, success levels and the resistance table, spot rules, magic, sorcery, psychic powers, superpowers, weapons, armour and creatures. Reserved Material (trademarks, art, logos) excluded."
   }
 ]
