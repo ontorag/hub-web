@@ -13,5 +13,25 @@
     "repo": "openhistorymap/domaslaw",
     "title": "Domasław and Chrzanów Bronze Age cemetery",
     "description": "The 2022 source catalogue (IAE PAN, CC BY-SA 3.0 PL) of a Lusatian Urnfield cemetery near Wrocław: 1,548 features, aligned to the Open History Map ontology. The same repository is a GeoContext map with a Storybook narration."
+  },
+  {
+    "repo": "openfantasymap/srd52-ontorag",
+    "title": "D&D SRD 5.2 (System Reference Document 5.2)",
+    "description": "A knowledge graph over the System Reference Document 5.2 (CC BY 4.0, Wizards of the Coast): classes, species, spells, monsters, equipment, rules and conditions, with printed page citations."
+  },
+  {
+    "repo": "openfantasymap/blades-srd-ontorag",
+    "title": "Forged in the Dark SRD",
+    "description": "A knowledge graph over the Blades in the Dark SRD (CC BY 3.0, One Seven Design): the Forged in the Dark rules (actions, position and effect, stress, trauma, harm, crews, downtime), each entity marked as shared by every FitD game or SRD-specific."
+  },
+  {
+    "repo": "openfantasymap/pf1e-prd-ontorag",
+    "title": "d20 fantasy core rules (PRD)",
+    "description": "A knowledge graph over the Open Game Content of the Pathfinder Roleplaying Game Reference Document, Core Rulebook (OGL 1.0a): races, classes with level tables, skills, feats, spells, equipment, magic items and combat rules. No Product Identity."
+  },
+  {
+    "repo": "openfantasymap/fate-srd-ontorag",
+    "title": "Fate SRD",
+    "description": "A knowledge graph over Evil Hat's CC BY Fate SRDs (Core, Accelerated, Condensed, the toolkits and open worlds): aspects, the four actions and outcomes, skills and approaches, stunts, stress and consequences, the ladder. Fate is a trademark of Evil Hat Productions, LLC."
   }
 ]
